@@ -1,15 +1,15 @@
 plugins {
-    id("net.fabricmc.fabric-loom") version "1.17.21"
+    id("net.fabricmc.fabric-loom") version "1.20.2"
     id("java")
     id("com.github.johnrengelman.shadow") version "8.1.1"
 }
 
-val minecraftVersion = "26.3"
-val loaderVersion = "0.19.5"
-val fabricVersion = "0.164.0+26.3"
+val minecraftVersion = "26.4"
+val loaderVersion = "0.20.1"
+val fabricVersion = "0.169.3+26.4"
 
 group = "me.rhys"
-version = "1.3"
+version = "1.4"
 
 repositories {
     mavenCentral()
